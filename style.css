@@ -1,0 +1,34 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #f4f4f4;
+}
+
+input {
+    padding: 10px;
+    width: 200px;
+}
+
+button {
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+li {
+    list-style: none;
+    background: white;
+    margin: 5px;
+    padding: 10px;
+}
+button {
+    background-color: #4CAF50;
+    color:black;
+    border:none;
+    border-radius:5px;
+}
+li {
+    display:flex;
+    justify-content:space=between;
+    border-radius:5px;
+}
